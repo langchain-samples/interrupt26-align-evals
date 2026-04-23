@@ -19,7 +19,11 @@ Copy the example env file and fill in your LangSmith API key:
 cp example.env .env
 ```
 
-Grab an API key from [smith.langchain.com](https://smith.langchain.com) (Settings → API Keys) and paste it into `.env` as the value for `LANGSMITH_API_KEY`.
+Grab an API key from [smith.langchain.com](https://smith.langchain.com) (Settings → API Keys), then open `.env` in your editor and paste it as the value for `LANGSMITH_API_KEY`:
+
+```bash
+open -e .env   # macOS — or: code .env / vim .env / nano .env
+```
 
 ### 3. Install `uv`
 
