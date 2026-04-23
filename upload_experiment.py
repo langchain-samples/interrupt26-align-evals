@@ -18,9 +18,9 @@ EXERCISES = [
         "experiment_prefix": "pii-detection",
     },
     {
-        "dataset_name": "interrupt-hand-off",
-        "jsonl_file": os.path.join(DATASET_DIR, "hand_off.jsonl"),
-        "experiment_prefix": "hand-off",
+        "dataset_name": "interrupt-handoff-accuracy",
+        "jsonl_file": os.path.join(DATASET_DIR, "handoff_accuracy.jsonl"),
+        "experiment_prefix": "handoff-accuracy",
     },
 ]
 
